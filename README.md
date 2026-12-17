@@ -1,0 +1,2 @@
+# Early-Detection-of-Parkinson-s-Disease-Using-Deep-Learning-with-real-Datasets
+Early Detection of Parkinson's Disease using resting-state 64-channel EEG signals and deep learning. This project includes EEG preprocessing, normalization, segmentation, and classification using CNN, CNN-LSTM, and EEGNet models. Performance is evaluated using Accuracy, Precision, Recall, F1-Score, ROC-AUC, and confusion matrix analysis.
